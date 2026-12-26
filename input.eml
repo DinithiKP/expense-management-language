@@ -1,0 +1,16 @@
+BEGIN
+
+# Record monthly income
+INCOME "Salary" 50000;
+
+# Define food budget
+BUDGET "Food" 6000;
+
+# Record expenses
+EXPENSE "Food" 5000; # Groceries
+EXPENSE "Transport" 3000;
+
+CHECK BUDGET "Food";
+SUMMARY;
+
+END

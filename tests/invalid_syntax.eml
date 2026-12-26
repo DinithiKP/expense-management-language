@@ -1,0 +1,3 @@
+BEGIN
+EXPENSE 5000 "Food";
+END

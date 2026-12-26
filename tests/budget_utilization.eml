@@ -1,0 +1,17 @@
+BEGIN
+INCOME "Salary" 50000;
+
+BUDGET "Food" 6000;
+BUDGET "Transport" 5000;
+BUDGET "Shopping" 8000;
+BUDGET "Utilities" 2000;
+BUDGET "Emergency" 0;
+
+EXPENSE "Food" 6500;
+EXPENSE "Transport" 3000;
+EXPENSE "Shopping" 2000;
+EXPENSE "Utilities" 2000;
+EXPENSE "Emergency" 500;
+
+SUMMARY;
+END

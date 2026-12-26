@@ -1,0 +1,21 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Generated compiler files
+parser.tab.c
+parser.tab.h
+lex.yy.c
+eml
+*.o
+
+# Environment variables
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
